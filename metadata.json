@@ -1,0 +1,6 @@
+{
+  "name": "PharmaFlow ERP",
+  "description": "Complete Pharmaceutical Distribution & Retail Management ERP with FEFO batch inventory, multi-company accounting, Nepal VAT compliance, and Google Sheets & Apps Script architecture.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
